@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>FLOOFI</title>
+   <link href="style.css" rel="stylesheet">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+   <script defer src="script.js"></script>
+</head>
+
+<body>
+   <section id="nav-bar">
+      <nav class="navbar navbar-expand-lg">
+         <a href="index.html" class="navbar-brand"><img src="images/Logo_v3.png"></a>
+         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <i class="fa-solid fa-bars"></i>
+         </button>
+         <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+               <li class="nav-item">
+                  <a href="index.html" class="nav-link">HOME</a>
+               </li>
+               <li class="nav-item">
+                  <a href="about.html" class="nav-link">ABOUT US</a>
+               </li>
+               <li class="nav-item">
+                  <a href="product.html" class="nav-link">PRODUCTS</a>
+               </li>
+            </ul>
+         </div>
+      </nav>
+   </section>
+
+   <!------------Hero Section------------->
+
+   <section id="hero" class="text-center text-md-start">
+      <div class="container">
+         <div class="row align-items-center">
+            <div class="col-md-6">
+               <h1 class="hero-title">TREAT YOUR PETS</h1>
+               <p class="hero-body">Everything a pet needs in one website. Choose from a selection of pet food, pet toys, pet clothing, and more!</p>
+               <a href="product.html"><img src="images/Shop_btn.png" alt="Shop button" class="shop-btn"></a>
+            </div>
+            <div class="col-md-6 text-center">
+               <img src="images/Person_with_dog_v2.png" class="img-fluid d-none d-md-block" alt="Person holding dog">
+            </div>
+         </div>
+      </div>
+      <img src="images/wave.png" class="divider" alt="wave section divider">
+   </section>
+
+   <!--------------Products Section---------------->
+
+   <section id="product" class="py-5">
+      <div class="container">
+         <h1 class="product-title text-center">Our Products</h1>
+
+         <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+               <div class="h-100 card text-center">
+                  <img src="images/dog_food.png" class="card-img" alt="product1">
+
+                  <div class="card-body">
+                     <h5 class="card-title">Dog Food</h5>
+                     <p class="card-text">Top Quality Kibble. Made from real meat. Our formulation makes sure to reduce the sodium content compared to other brands. </p>
+                  </div>
+                  <div class="d-flex justify-content-around card-bottom">
+                     <h4 class="card-price">₱49.99 <span class="card-unit">per kilo</span></h4>
+                     <a href="product.html" class="btn product-btn">Buy Now</a>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3">
+               <div class="h-100 card text-center">
+                  <img src="images/cat_food.png" class="card-img" alt="product1">
+
+                  <div class="card-body">
+                     <h5 class="card-title">Cat Food</h5>
+                     <p class="card-text">Made for cats of all ages. Our kibble's formulation makes it irresistible for all your feline friends.</p>
+                  </div>
+                  <div class="d-flex justify-content-around card-bottom">
+                     <h4 class="card-price">₱49.99 <span class="card-unit">per kilo</span></h4>
+                     <a href="product.html" class="btn product-btn">Buy Now</a>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3">
+               <div class="h-100 card text-center">
+                  <img src="images/bird_food.png" class="card-img" alt="product1">
+
+                  <div class="card-body">
+                     <h5 class="card-title">Bird Food</h5>
+                     <p class="card-text">Healthy, organic seeds. Our bird feed's mixture ensures that your feathery friends gets all the nutrition they need.</p>
+                  </div>
+                  <div class="d-flex justify-content-around card-bottom">
+                     <h4 class="card-price">₱59.99 <span class="card-unit">per kilo</span></h4>
+                     <a href="product.html" class="btn product-btn">Buy Now</a>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3">
+               <div class="h-100 card text-center">
+                  <img src="images/hamster_food.png" class="card-img" alt="product1">
+
+                  <div class="card-body">
+                     <h5 class="card-title">Hamster Food</h5>
+                     <p class="card-text">Treats for your small furry friends. Packed with essential nutrients like Vitamin A, D, E, and K.</p>
+                  </div>
+                  <div class="d-flex justify-content-around card-bottom">
+                     <h4 class="card-price">₱59.99 <span class="card-unit">per kilo</span></h4>
+                     <a href="product.html" class="btn product-btn">Buy Now</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!--------------About Us Section---------------->
+
+   <section id="about-us">
+      <div class="container">
+         <h1 class="about-title text-center">Our Beliefs</h1>
+         <div class="row">
+            <div class="col-md-6">
+               <img src="images/Pets.png" class="img-fluid d-none d-md-block about-img" alt="A cat and dog sitting">
+            </div>
+            <div class="col-md-6">
+               <p class="about-body">We believe our pets should have the best of the best at an affordable price.</p>
+               <p class="about-body">Here's how we make that happen:</p>
+               <ul>
+                  <li class="about-list">We source our products locally, keeping the costs low.</li>
+                  <li class="about-list">We ensure quality is always checked.</li>
+                  <li class="about-list">We hire competent animal care specialists.</li>
+                  <li class="about-list">We have a dedicated team for customer concerns and needs.</li>
+               </ul>
+               <a href="about.html"><img src="images/Learn_more.png" class="learn-more-btn" alt="Learn More"></a>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!--------------Contact Us Section---------------->
+
+   <section id="contact" class="py-5 text-center text-md-start">
+      <div class="container py-3">
+         <div class="row">
+            <div class="col-lg-6">
+               <h1>CONTACT US</h1>
+               <div class="my-4"></div>
+               <p>Have any suggestions, clarifications, or feedback? Send us a message below!</p>
+            </div>
+            <div class="row py-3">
+               <div class="col-lg-6">
+                  <div class="row pt-2">
+                     <div class="col-2 col-lg-3">
+                        <div class="circle">
+                           <span><i class="fa-solid fa-location-crosshairs"></i></span>
+                        </div>
+                     </div>
+                        <div class="col-10 col-lg-9 pt-2">
+                           <p>Blk 10, Lot 10, Dog Street, North Avenue 1001</p>
+                        </div>
+                  </div>
+                  <div class="row pt-2">
+                     <div class="col-2 col-lg-3">
+                        <div class="circle">
+                           <span><i class="fa-solid fa-feather"></i></span>
+                        </div>
+                     </div>
+                        <div class="col-10 col-lg-9 pt-2">
+                           <p>Blk 5, Lot 5, Cat Street, North Avenue 1001</p>
+                        </div>
+                  </div>
+                  <div class="row pt-2">
+                     <div class="col-2 col-lg-3">
+                        <div class="circle">
+                           <span><i class="fa-solid fa-phone"></i></span>
+                        </div>
+                     </div>
+                        <div class="col-10 col-lg-9 pt-2">
+                           <p>+63 000 1234 / 8888-1234</p>
+                        </div>
+                  </div>
+                  <div class="row pt-2">
+                     <div class="col-2 col-lg-3">
+                        <div class="circle">
+                           <span><i class="fa-solid fa-envelope"></i></span>
+                        </div>
+                     </div>
+                        <div class="col-10 col-lg-9 pt-2">
+                           <p>customersupport@floofi.com</p>
+                        </div>
+                  </div>
+               </div>
+               <div class="col-lg-6 mt-3">
+                  <form id="form" action="/">
+                     <div class="input-control">
+                        <input id="username" name="username" type="text" placeholder="Your Name Here">
+                        <div class="error"></div>
+                     </div>
+                     <div class="input-control">
+                        <input id="email" name="email" type="text" placeholder="Your Email Here">
+                        <div class="error"></div>
+                     </div>
+                     <div class="input-control">
+                        <input id="phone" name="phone" type="text" placeholder="Your Phone Number Here">
+                        <div class="error"></div>
+                     </div>
+                     <div class="input-control">
+                        <input id="message" name="message" type="text" placeholder="Your Message Here">
+                        <div class="error"></div>
+                     </div>
+                     <button class="contact-btn mt-3" type="submit">Send Now</button>
+                  </form>
+               </div>
+            </div>
+         </div> 
+      </div>
+      <a href="#top"><i class="fa-solid fa-angle-up"></i></a>
+   </section>
+
+   <!--------------Footer Section---------------->
+
+   <section id="footer">
+      <footer class="container">
+         <div class="row">
+            <div class="col-3 footer-link">
+               <div class="py-3 footer-tab">
+                  <a href="index.html" class="footer-tab-txt">FLOOFI</a>
+               </div>
+               <a href="index.html">Home</a>
+               <a href="product.html">Products</a>
+               <a href="about.html">About Us</a>
+            </div>
+            <div class="col-3 footer-link">
+               <div class="py-3 footer-tab">
+                  <a href="product.html" class="footer-tab-txt">PRODUCTS</a>
+               </div>
+               <a href="product.html">Pet Food</a>
+               <a href="product.html">Pet Toys</a>
+               <a href="product.html">Pet Vitamins</a>
+            </div>
+            <div class="col-3 footer-link ">
+               <div class="py-3 footer-tab">
+                  <a href="about.html" class="footer-tab-txt">ABOUT US</a>
+               </div>
+               <a href="about.html">Our Story</a>
+               <a href="about.html">Our Mission</a>
+               <a href="about.html">Our Team</a>
+            </div>
+            <div class="py-3 col-3 d-flex flex-column flex-md-row justify-content-around footer-icons">
+               <a href="#"><i class="fa-brands fa-facebook"></i></a>
+               <a href="#"><i class="fa-brands fa-twitter"></i></a>
+               <a href="#"><i class="fa-brands fa-youtube"></i></a>
+               <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+         </div>
+         <div class="footer-copyright">
+            <p><span><i class="fa-regular fa-copyright"></i></span> 2025 FLOOFI. All rights reserved.</p>
+            <p>Images sourced from Freepik & Unsplash</p>
+         </div>
+      </footer>
+   </section>
+
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
